@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Variáveis de ambiente e segredos (nunca subir)
+.env
+.env.*
+!.env.example
+
+# Pastas de ferramentas de IA / configurações locais
+.claude/
+CLAUDE.local.md
+
+# Fotos originais em alta resolução (o site usa as versões otimizadas casal-*.jpg)
+src/assets/images/F&V-*
+
+# Ligação local com o projeto da Vercel
+.vercel
+
+# Fotos do ensaio que o convite não usa
+src/assets/images/casal-1.jpg
+src/assets/images/casal-3.jpg
+src/assets/images/casal-8.jpg
+src/assets/images/casal-9.jpg
